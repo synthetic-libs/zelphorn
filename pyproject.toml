@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "zelphorn"
+version = "0.1.0"
+description = "A synthetic library for context retrieval evaluations"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
